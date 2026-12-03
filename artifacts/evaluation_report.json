@@ -1,0 +1,334 @@
+{
+  "cohort_summary": {
+    "n_patients": 40336,
+    "n_sepsis_patients": 2932,
+    "sepsis_patient_rate": 0.07268940896469656,
+    "total_patient_hours": 1552210,
+    "positive_hours": 27916,
+    "positive_hour_rate": 0.01798467990800214,
+    "mean_los_hours": 38.48200119000396
+  },
+  "splits": {
+    "train": {
+      "n_patients": 26217,
+      "n_sepsis_patients": 1906,
+      "sepsis_patient_rate": 0.07270091925086776,
+      "total_patient_hours": 1008856,
+      "positive_hours": 18178,
+      "positive_hour_rate": 0.018018428794595066,
+      "mean_los_hours": 38.48098562001755
+    },
+    "val": {
+      "n_patients": 6051,
+      "n_sepsis_patients": 440,
+      "sepsis_patient_rate": 0.07271525367707816,
+      "total_patient_hours": 231740,
+      "positive_hours": 4185,
+      "positive_hour_rate": 0.018059031673427116,
+      "mean_los_hours": 38.29780201619567
+    },
+    "test": {
+      "n_patients": 8068,
+      "n_sepsis_patients": 586,
+      "sepsis_patient_rate": 0.07263262270699058,
+      "total_patient_hours": 311614,
+      "positive_hours": 5553,
+      "positive_hour_rate": 0.01782012361447175,
+      "mean_los_hours": 38.623450669310856
+    }
+  },
+  "ensemble_weights": {
+    "xgboost": 0.6,
+    "lstm": 0.15,
+    "gru": 0.25
+  },
+  "val_metrics": {
+    "xgboost": {
+      "threshold": 0.15,
+      "utility_score": 0.4191424547798319,
+      "auroc": 0.8359614426982047,
+      "auprc": 0.11526952262583824,
+      "f1": 0.13962062516697835,
+      "precision": 0.07859828545645962,
+      "recall": 0.6243727598566309,
+      "specificity": 0.8653863901034915,
+      "patient_sensitivity": 0.8136363636363636,
+      "early_warning_sensitivity": 0.7522727272727273,
+      "false_alarm_patient_rate": 0.34111566565674567,
+      "median_lead_time_hours": 12.0,
+      "mean_lead_time_hours": 8.410614525139664,
+      "n_sepsis_patients": 440.0,
+      "n_non_sepsis_patients": 5611.0
+    },
+    "lstm": {
+      "threshold": 0.18,
+      "utility_score": 0.3248534498682522,
+      "auroc": 0.793066016022437,
+      "auprc": 0.09459081760581488,
+      "f1": 0.11856581273250139,
+      "precision": 0.06664096328370603,
+      "recall": 0.5369175627240144,
+      "specificity": 0.861699369383226,
+      "patient_sensitivity": 0.7386363636363636,
+      "early_warning_sensitivity": 0.6704545454545454,
+      "false_alarm_patient_rate": 0.35733380859026914,
+      "median_lead_time_hours": 11.0,
+      "mean_lead_time_hours": 8.086153846153847,
+      "n_sepsis_patients": 440.0,
+      "n_non_sepsis_patients": 5611.0
+    },
+    "gru": {
+      "threshold": 0.16999999999999998,
+      "utility_score": 0.3436243390837725,
+      "auroc": 0.797926386801547,
+      "auprc": 0.09616307519839318,
+      "f1": 0.12271735079593249,
+      "precision": 0.06905125670291483,
+      "recall": 0.5507765830346476,
+      "specificity": 0.8634352134648766,
+      "patient_sensitivity": 0.7272727272727273,
+      "early_warning_sensitivity": 0.6590909090909091,
+      "false_alarm_patient_rate": 0.3163428978791659,
+      "median_lead_time_hours": 12.0,
+      "mean_lead_time_hours": 8.290625,
+      "n_sepsis_patients": 440.0,
+      "n_non_sepsis_patients": 5611.0
+    },
+    "ensemble": {
+      "threshold": 0.15,
+      "utility_score": 0.40505659132208544,
+      "auroc": 0.831169993248314,
+      "auprc": 0.11806942816897326,
+      "f1": 0.13278155783487355,
+      "precision": 0.0742834417521234,
+      "recall": 0.6248506571087217,
+      "specificity": 0.8567906659928369,
+      "patient_sensitivity": 0.8045454545454546,
+      "early_warning_sensitivity": 0.7454545454545455,
+      "false_alarm_patient_rate": 0.3286401710924969,
+      "median_lead_time_hours": 12.0,
+      "mean_lead_time_hours": 8.443502824858758,
+      "n_sepsis_patients": 440.0,
+      "n_non_sepsis_patients": 5611.0
+    }
+  },
+  "test_metrics": {
+    "xgboost": {
+      "threshold": 0.15,
+      "utility_score": 0.41521293674515775,
+      "auroc": 0.8409865171002797,
+      "auprc": 0.1150770044090158,
+      "f1": 0.1334433794151301,
+      "precision": 0.07447966832781942,
+      "recall": 0.640554655141365,
+      "specificity": 0.8555810769748514,
+      "patient_sensitivity": 0.8139931740614335,
+      "early_warning_sensitivity": 0.7713310580204779,
+      "false_alarm_patient_rate": 0.3409516172146485,
+      "median_lead_time_hours": 12.0,
+      "mean_lead_time_hours": 8.79035639412998,
+      "n_sepsis_patients": 586.0,
+      "n_non_sepsis_patients": 7482.0
+    },
+    "lstm": {
+      "threshold": 0.18,
+      "utility_score": 0.3682479980153111,
+      "auroc": 0.812715407894536,
+      "auprc": 0.10411101186315903,
+      "f1": 0.1254352734090996,
+      "precision": 0.07017318519469955,
+      "recall": 0.5903115433099225,
+      "specificity": 0.8580838460306932,
+      "patient_sensitivity": 0.7696245733788396,
+      "early_warning_sensitivity": 0.7201365187713311,
+      "false_alarm_patient_rate": 0.34977278802459233,
+      "median_lead_time_hours": 12.0,
+      "mean_lead_time_hours": 8.496674057649667,
+      "n_sepsis_patients": 586.0,
+      "n_non_sepsis_patients": 7482.0
+    },
+    "gru": {
+      "threshold": 0.16999999999999998,
+      "utility_score": 0.35970482503954004,
+      "auroc": 0.8177402195611202,
+      "auprc": 0.09925880739970185,
+      "f1": 0.1212854245362014,
+      "precision": 0.06763094546360089,
+      "recall": 0.5868899693859175,
+      "specificity": 0.8532024661750436,
+      "patient_sensitivity": 0.7474402730375427,
+      "early_warning_sensitivity": 0.6825938566552902,
+      "false_alarm_patient_rate": 0.31796311146752204,
+      "median_lead_time_hours": 12.0,
+      "mean_lead_time_hours": 8.399543378995434,
+      "n_sepsis_patients": 586.0,
+      "n_non_sepsis_patients": 7482.0
+    },
+    "ensemble": {
+      "threshold": 0.15,
+      "utility_score": 0.4138654585183061,
+      "auroc": 0.8443261390674623,
+      "auprc": 0.12044876063278322,
+      "f1": 0.12920596993634206,
+      "precision": 0.07170281823939202,
+      "recall": 0.6524401224563299,
+      "specificity": 0.8467462368612793,
+      "patient_sensitivity": 0.810580204778157,
+      "early_warning_sensitivity": 0.757679180887372,
+      "false_alarm_patient_rate": 0.3277198609997327,
+      "median_lead_time_hours": 12.0,
+      "mean_lead_time_hours": 8.766315789473683,
+      "n_sepsis_patients": 586.0,
+      "n_non_sepsis_patients": 7482.0
+    }
+  },
+  "top_xgb_features": [
+    {
+      "feature": "ICULOS",
+      "importance": 0.04205155745148659
+    },
+    {
+      "feature": "SIRS_score_mean_3h",
+      "importance": 0.032664474099874496
+    },
+    {
+      "feature": "Lactate_obs_cnt_6h",
+      "importance": 0.03216363489627838
+    },
+    {
+      "feature": "NEWS2_proxy_min_3h",
+      "importance": 0.03131216764450073
+    },
+    {
+      "feature": "NEWS2_proxy",
+      "importance": 0.02162751369178295
+    },
+    {
+      "feature": "NEWS2_proxy_max_3h",
+      "importance": 0.02153898775577545
+    },
+    {
+      "feature": "NEWS2_proxy_mean_3h",
+      "importance": 0.016969602555036545
+    },
+    {
+      "feature": "Bilirubin_total_tslm",
+      "importance": 0.01665133610367775
+    },
+    {
+      "feature": "Lactate_tslm",
+      "importance": 0.015571179799735546
+    },
+    {
+      "feature": "pH_obs_cnt_6h",
+      "importance": 0.015232392586767673
+    },
+    {
+      "feature": "Bilirubin_total_obs_cnt_6h",
+      "importance": 0.01443259883671999
+    },
+    {
+      "feature": "NEWS2_proxy_mean_12h",
+      "importance": 0.012460115365684032
+    },
+    {
+      "feature": "Temp_max_6h",
+      "importance": 0.010646147653460503
+    },
+    {
+      "feature": "Temp_max_3h",
+      "importance": 0.010553625412285328
+    },
+    {
+      "feature": "SIRS_score",
+      "importance": 0.010530499741435051
+    },
+    {
+      "feature": "pH_tslm",
+      "importance": 0.010213413275778294
+    },
+    {
+      "feature": "NEWS2_proxy_max_12h",
+      "importance": 0.009567624889314175
+    },
+    {
+      "feature": "Temp",
+      "importance": 0.008889487013220787
+    },
+    {
+      "feature": "NEWS2_proxy_mean_6h",
+      "importance": 0.008268464356660843
+    },
+    {
+      "feature": "Creatinine_diff_6h",
+      "importance": 0.008082456886768341
+    }
+  ],
+  "rnn_histories": {
+    "lstm": [
+      {
+        "epoch": 1.0,
+        "train_loss": 0.3188841931416103,
+        "val_auprc": 0.09459081760581488
+      },
+      {
+        "epoch": 2.0,
+        "train_loss": 0.2769664270882674,
+        "val_auprc": 0.0902240879450721
+      },
+      {
+        "epoch": 3.0,
+        "train_loss": 0.2404140850291049,
+        "val_auprc": 0.07532023076730834
+      },
+      {
+        "epoch": 4.0,
+        "train_loss": 0.2042286849106543,
+        "val_auprc": 0.07166751736616475
+      },
+      {
+        "epoch": 5.0,
+        "train_loss": 0.1599152176423682,
+        "val_auprc": 0.06546449906553102
+      },
+      {
+        "epoch": 6.0,
+        "train_loss": 0.14082811700660003,
+        "val_auprc": 0.06426360644800191
+      }
+    ],
+    "gru": [
+      {
+        "epoch": 1.0,
+        "train_loss": 0.32179195633343216,
+        "val_auprc": 0.09616307519839318
+      },
+      {
+        "epoch": 2.0,
+        "train_loss": 0.28569681014540715,
+        "val_auprc": 0.08416452647628252
+      },
+      {
+        "epoch": 3.0,
+        "train_loss": 0.259070964480994,
+        "val_auprc": 0.08035109591782064
+      },
+      {
+        "epoch": 4.0,
+        "train_loss": 0.2335681279339123,
+        "val_auprc": 0.07265626159459096
+      },
+      {
+        "epoch": 5.0,
+        "train_loss": 0.19475578946679165,
+        "val_auprc": 0.062160841980147444
+      },
+      {
+        "epoch": 6.0,
+        "train_loss": 0.1774500419686097,
+        "val_auprc": 0.0669756920421335
+      }
+    ]
+  },
+  "elapsed_seconds": 530.51
+}

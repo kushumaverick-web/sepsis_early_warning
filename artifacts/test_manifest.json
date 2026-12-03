@@ -1,0 +1,2002 @@
+[
+  {
+    "patient_id": "p107860",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p107860.psv",
+    "has_sepsis": true,
+    "n_hours": 9,
+    "onset_hour": 6,
+    "age": 47.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p010264",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p010264.psv",
+    "has_sepsis": true,
+    "n_hours": 62,
+    "onset_hour": 59,
+    "age": 21.9,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p016754",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p016754.psv",
+    "has_sepsis": true,
+    "n_hours": 9,
+    "onset_hour": 6,
+    "age": 46.9,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p000939",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p000939.psv",
+    "has_sepsis": true,
+    "n_hours": 75,
+    "onset_hour": 71,
+    "age": 77.2,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p013976",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p013976.psv",
+    "has_sepsis": true,
+    "n_hours": 183,
+    "onset_hour": 180,
+    "age": 63.1,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p109998",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p109998.psv",
+    "has_sepsis": true,
+    "n_hours": 8,
+    "onset_hour": 6,
+    "age": 58.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p007599",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p007599.psv",
+    "has_sepsis": true,
+    "n_hours": 23,
+    "onset_hour": 19,
+    "age": 55.7,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p017343",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p017343.psv",
+    "has_sepsis": true,
+    "n_hours": 109,
+    "onset_hour": 106,
+    "age": 54.4,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p109273",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p109273.psv",
+    "has_sepsis": true,
+    "n_hours": 23,
+    "onset_hour": 20,
+    "age": 63.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p015335",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p015335.psv",
+    "has_sepsis": true,
+    "n_hours": 24,
+    "onset_hour": 21,
+    "age": 79.6,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p100232",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p100232.psv",
+    "has_sepsis": true,
+    "n_hours": 98,
+    "onset_hour": 95,
+    "age": 72.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p018163",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p018163.psv",
+    "has_sepsis": true,
+    "n_hours": 56,
+    "onset_hour": 53,
+    "age": 64.5,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p014019",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p014019.psv",
+    "has_sepsis": true,
+    "n_hours": 9,
+    "onset_hour": 6,
+    "age": 60.4,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p013337",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p013337.psv",
+    "has_sepsis": true,
+    "n_hours": 51,
+    "onset_hour": 47,
+    "age": 75.8,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p011624",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p011624.psv",
+    "has_sepsis": true,
+    "n_hours": 8,
+    "onset_hour": 6,
+    "age": 78.5,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p119545",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p119545.psv",
+    "has_sepsis": true,
+    "n_hours": 310,
+    "onset_hour": 307,
+    "age": 61.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p018660",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p018660.psv",
+    "has_sepsis": true,
+    "n_hours": 125,
+    "onset_hour": 121,
+    "age": 75.9,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p002774",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p002774.psv",
+    "has_sepsis": true,
+    "n_hours": 26,
+    "onset_hour": 22,
+    "age": 81.7,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p111529",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p111529.psv",
+    "has_sepsis": true,
+    "n_hours": 42,
+    "onset_hour": 38,
+    "age": 60.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p013035",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p013035.psv",
+    "has_sepsis": true,
+    "n_hours": 154,
+    "onset_hour": 150,
+    "age": 80.1,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p009785",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p009785.psv",
+    "has_sepsis": true,
+    "n_hours": 10,
+    "onset_hour": 6,
+    "age": 47.8,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p104483",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p104483.psv",
+    "has_sepsis": true,
+    "n_hours": 31,
+    "onset_hour": 28,
+    "age": 31.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p007980",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p007980.psv",
+    "has_sepsis": true,
+    "n_hours": 24,
+    "onset_hour": 21,
+    "age": 39.5,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p005179",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p005179.psv",
+    "has_sepsis": true,
+    "n_hours": 55,
+    "onset_hour": 51,
+    "age": 44.2,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p109176",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p109176.psv",
+    "has_sepsis": true,
+    "n_hours": 8,
+    "onset_hour": 6,
+    "age": 38.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p009541",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p009541.psv",
+    "has_sepsis": true,
+    "n_hours": 97,
+    "onset_hour": 94,
+    "age": 68.9,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p115214",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p115214.psv",
+    "has_sepsis": true,
+    "n_hours": 54,
+    "onset_hour": 51,
+    "age": 68.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p118804",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p118804.psv",
+    "has_sepsis": true,
+    "n_hours": 221,
+    "onset_hour": 217,
+    "age": 29.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p004986",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p004986.psv",
+    "has_sepsis": true,
+    "n_hours": 8,
+    "onset_hour": 6,
+    "age": 86.3,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p107939",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p107939.psv",
+    "has_sepsis": true,
+    "n_hours": 33,
+    "onset_hour": 29,
+    "age": 27.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p003729",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p003729.psv",
+    "has_sepsis": true,
+    "n_hours": 96,
+    "onset_hour": 92,
+    "age": 77.4,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p118429",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p118429.psv",
+    "has_sepsis": true,
+    "n_hours": 26,
+    "onset_hour": 22,
+    "age": 69.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p014259",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p014259.psv",
+    "has_sepsis": true,
+    "n_hours": 57,
+    "onset_hour": 54,
+    "age": 67.2,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p101517",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p101517.psv",
+    "has_sepsis": true,
+    "n_hours": 23,
+    "onset_hour": 19,
+    "age": 55.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p105862",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p105862.psv",
+    "has_sepsis": true,
+    "n_hours": 47,
+    "onset_hour": 43,
+    "age": 76.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p113406",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p113406.psv",
+    "has_sepsis": true,
+    "n_hours": 8,
+    "onset_hour": 6,
+    "age": 89.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p103037",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p103037.psv",
+    "has_sepsis": true,
+    "n_hours": 48,
+    "onset_hour": 44,
+    "age": 66.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p006743",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p006743.psv",
+    "has_sepsis": true,
+    "n_hours": 62,
+    "onset_hour": 58,
+    "age": 82.7,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p101189",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p101189.psv",
+    "has_sepsis": true,
+    "n_hours": 30,
+    "onset_hour": 26,
+    "age": 59.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p100673",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p100673.psv",
+    "has_sepsis": true,
+    "n_hours": 53,
+    "onset_hour": 50,
+    "age": 85.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p113009",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p113009.psv",
+    "has_sepsis": true,
+    "n_hours": 8,
+    "onset_hour": 6,
+    "age": 28.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p018145",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p018145.psv",
+    "has_sepsis": true,
+    "n_hours": 144,
+    "onset_hour": 141,
+    "age": 74.7,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p107267",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p107267.psv",
+    "has_sepsis": true,
+    "n_hours": 66,
+    "onset_hour": 62,
+    "age": 77.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p107869",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p107869.psv",
+    "has_sepsis": true,
+    "n_hours": 8,
+    "onset_hour": 6,
+    "age": 57.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p106246",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p106246.psv",
+    "has_sepsis": true,
+    "n_hours": 84,
+    "onset_hour": 80,
+    "age": 47.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p112166",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p112166.psv",
+    "has_sepsis": true,
+    "n_hours": 53,
+    "onset_hour": 50,
+    "age": 71.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p111099",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p111099.psv",
+    "has_sepsis": true,
+    "n_hours": 12,
+    "onset_hour": 8,
+    "age": 71.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p003893",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p003893.psv",
+    "has_sepsis": true,
+    "n_hours": 15,
+    "onset_hour": 11,
+    "age": 48.5,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p100838",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p100838.psv",
+    "has_sepsis": true,
+    "n_hours": 43,
+    "onset_hour": 39,
+    "age": 18.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p110738",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p110738.psv",
+    "has_sepsis": true,
+    "n_hours": 13,
+    "onset_hour": 9,
+    "age": 37.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p118674",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p118674.psv",
+    "has_sepsis": true,
+    "n_hours": 22,
+    "onset_hour": 19,
+    "age": 59.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p007538",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p007538.psv",
+    "has_sepsis": true,
+    "n_hours": 10,
+    "onset_hour": 6,
+    "age": 55.7,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p006051",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p006051.psv",
+    "has_sepsis": true,
+    "n_hours": 32,
+    "onset_hour": 28,
+    "age": 67.7,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p019477",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p019477.psv",
+    "has_sepsis": true,
+    "n_hours": 8,
+    "onset_hour": 6,
+    "age": 43.2,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p010606",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p010606.psv",
+    "has_sepsis": true,
+    "n_hours": 61,
+    "onset_hour": 57,
+    "age": 70.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p010936",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p010936.psv",
+    "has_sepsis": true,
+    "n_hours": 33,
+    "onset_hour": 29,
+    "age": 59.3,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p014064",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p014064.psv",
+    "has_sepsis": true,
+    "n_hours": 65,
+    "onset_hour": 61,
+    "age": 67.6,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p110004",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p110004.psv",
+    "has_sepsis": true,
+    "n_hours": 208,
+    "onset_hour": 204,
+    "age": 65.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p013056",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p013056.psv",
+    "has_sepsis": true,
+    "n_hours": 8,
+    "onset_hour": 6,
+    "age": 86.5,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p000847",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p000847.psv",
+    "has_sepsis": true,
+    "n_hours": 81,
+    "onset_hour": 77,
+    "age": 52.1,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p015955",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p015955.psv",
+    "has_sepsis": false,
+    "n_hours": 17,
+    "onset_hour": null,
+    "age": 68.5,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p003706",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p003706.psv",
+    "has_sepsis": false,
+    "n_hours": 40,
+    "onset_hour": null,
+    "age": 60.5,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p100265",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p100265.psv",
+    "has_sepsis": false,
+    "n_hours": 38,
+    "onset_hour": null,
+    "age": 34.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p117184",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p117184.psv",
+    "has_sepsis": false,
+    "n_hours": 19,
+    "onset_hour": null,
+    "age": 52.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p115796",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p115796.psv",
+    "has_sepsis": false,
+    "n_hours": 40,
+    "onset_hour": null,
+    "age": 49.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p001525",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p001525.psv",
+    "has_sepsis": false,
+    "n_hours": 25,
+    "onset_hour": null,
+    "age": 55.1,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p017383",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p017383.psv",
+    "has_sepsis": false,
+    "n_hours": 21,
+    "onset_hour": null,
+    "age": 74.8,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p019009",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p019009.psv",
+    "has_sepsis": false,
+    "n_hours": 28,
+    "onset_hour": null,
+    "age": 47.6,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p014550",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p014550.psv",
+    "has_sepsis": false,
+    "n_hours": 21,
+    "onset_hour": null,
+    "age": 67.6,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p105711",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p105711.psv",
+    "has_sepsis": false,
+    "n_hours": 24,
+    "onset_hour": null,
+    "age": 44.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p005968",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p005968.psv",
+    "has_sepsis": false,
+    "n_hours": 39,
+    "onset_hour": null,
+    "age": 70.2,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p015328",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p015328.psv",
+    "has_sepsis": false,
+    "n_hours": 12,
+    "onset_hour": null,
+    "age": 79.7,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p011850",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p011850.psv",
+    "has_sepsis": false,
+    "n_hours": 48,
+    "onset_hour": null,
+    "age": 21.3,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p105224",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p105224.psv",
+    "has_sepsis": false,
+    "n_hours": 26,
+    "onset_hour": null,
+    "age": 60.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p007970",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p007970.psv",
+    "has_sepsis": false,
+    "n_hours": 46,
+    "onset_hour": null,
+    "age": 46.5,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p103499",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p103499.psv",
+    "has_sepsis": false,
+    "n_hours": 50,
+    "onset_hour": null,
+    "age": 71.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p006086",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p006086.psv",
+    "has_sepsis": false,
+    "n_hours": 45,
+    "onset_hour": null,
+    "age": 56.7,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p018913",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p018913.psv",
+    "has_sepsis": false,
+    "n_hours": 46,
+    "onset_hour": null,
+    "age": 32.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p114528",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p114528.psv",
+    "has_sepsis": false,
+    "n_hours": 47,
+    "onset_hour": null,
+    "age": 55.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p013566",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p013566.psv",
+    "has_sepsis": false,
+    "n_hours": 55,
+    "onset_hour": null,
+    "age": 70.2,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p019785",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p019785.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 49.1,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p013670",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p013670.psv",
+    "has_sepsis": false,
+    "n_hours": 45,
+    "onset_hour": null,
+    "age": 78.6,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p119093",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p119093.psv",
+    "has_sepsis": false,
+    "n_hours": 38,
+    "onset_hour": null,
+    "age": 42.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p109082",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p109082.psv",
+    "has_sepsis": false,
+    "n_hours": 55,
+    "onset_hour": null,
+    "age": 35.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p119620",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p119620.psv",
+    "has_sepsis": false,
+    "n_hours": 48,
+    "onset_hour": null,
+    "age": 49.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p101491",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p101491.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 43.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p003479",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p003479.psv",
+    "has_sepsis": false,
+    "n_hours": 23,
+    "onset_hour": null,
+    "age": 41.6,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p115734",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p115734.psv",
+    "has_sepsis": false,
+    "n_hours": 46,
+    "onset_hour": null,
+    "age": 43.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p016745",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p016745.psv",
+    "has_sepsis": false,
+    "n_hours": 18,
+    "onset_hour": null,
+    "age": 59.8,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p102287",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p102287.psv",
+    "has_sepsis": false,
+    "n_hours": 30,
+    "onset_hour": null,
+    "age": 84.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p114170",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p114170.psv",
+    "has_sepsis": false,
+    "n_hours": 44,
+    "onset_hour": null,
+    "age": 75.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p112054",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p112054.psv",
+    "has_sepsis": false,
+    "n_hours": 54,
+    "onset_hour": null,
+    "age": 77.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p107995",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p107995.psv",
+    "has_sepsis": false,
+    "n_hours": 26,
+    "onset_hour": null,
+    "age": 53.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p106645",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p106645.psv",
+    "has_sepsis": false,
+    "n_hours": 76,
+    "onset_hour": null,
+    "age": 67.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p018900",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p018900.psv",
+    "has_sepsis": false,
+    "n_hours": 24,
+    "onset_hour": null,
+    "age": 55.8,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p007431",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p007431.psv",
+    "has_sepsis": false,
+    "n_hours": 25,
+    "onset_hour": null,
+    "age": 81.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p002014",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p002014.psv",
+    "has_sepsis": false,
+    "n_hours": 56,
+    "onset_hour": null,
+    "age": 71.6,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p107702",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p107702.psv",
+    "has_sepsis": false,
+    "n_hours": 59,
+    "onset_hour": null,
+    "age": 67.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p102475",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p102475.psv",
+    "has_sepsis": false,
+    "n_hours": 15,
+    "onset_hour": null,
+    "age": 48.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p105345",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p105345.psv",
+    "has_sepsis": false,
+    "n_hours": 40,
+    "onset_hour": null,
+    "age": 18.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p112846",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p112846.psv",
+    "has_sepsis": false,
+    "n_hours": 8,
+    "onset_hour": null,
+    "age": 71.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p117433",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p117433.psv",
+    "has_sepsis": false,
+    "n_hours": 44,
+    "onset_hour": null,
+    "age": 73.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p100398",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p100398.psv",
+    "has_sepsis": false,
+    "n_hours": 12,
+    "onset_hour": null,
+    "age": 72.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p010024",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p010024.psv",
+    "has_sepsis": false,
+    "n_hours": 46,
+    "onset_hour": null,
+    "age": 73.2,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p005963",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p005963.psv",
+    "has_sepsis": false,
+    "n_hours": 44,
+    "onset_hour": null,
+    "age": 49.9,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p105173",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p105173.psv",
+    "has_sepsis": false,
+    "n_hours": 12,
+    "onset_hour": null,
+    "age": 40.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p010136",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p010136.psv",
+    "has_sepsis": false,
+    "n_hours": 50,
+    "onset_hour": null,
+    "age": 55.1,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p116611",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p116611.psv",
+    "has_sepsis": false,
+    "n_hours": 46,
+    "onset_hour": null,
+    "age": 67.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p110485",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p110485.psv",
+    "has_sepsis": false,
+    "n_hours": 47,
+    "onset_hour": null,
+    "age": 29.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p002251",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p002251.psv",
+    "has_sepsis": false,
+    "n_hours": 37,
+    "onset_hour": null,
+    "age": 73.7,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p019039",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p019039.psv",
+    "has_sepsis": false,
+    "n_hours": 22,
+    "onset_hour": null,
+    "age": 43.5,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p113120",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p113120.psv",
+    "has_sepsis": false,
+    "n_hours": 50,
+    "onset_hour": null,
+    "age": 66.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p111018",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p111018.psv",
+    "has_sepsis": false,
+    "n_hours": 20,
+    "onset_hour": null,
+    "age": 67.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p002895",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p002895.psv",
+    "has_sepsis": false,
+    "n_hours": 21,
+    "onset_hour": null,
+    "age": 50.8,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p006298",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p006298.psv",
+    "has_sepsis": false,
+    "n_hours": 29,
+    "onset_hour": null,
+    "age": 74.5,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p118992",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p118992.psv",
+    "has_sepsis": false,
+    "n_hours": 38,
+    "onset_hour": null,
+    "age": 45.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p116098",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p116098.psv",
+    "has_sepsis": false,
+    "n_hours": 43,
+    "onset_hour": null,
+    "age": 79.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p015104",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p015104.psv",
+    "has_sepsis": false,
+    "n_hours": 42,
+    "onset_hour": null,
+    "age": 51.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p104902",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p104902.psv",
+    "has_sepsis": false,
+    "n_hours": 42,
+    "onset_hour": null,
+    "age": 32.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p119323",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p119323.psv",
+    "has_sepsis": false,
+    "n_hours": 30,
+    "onset_hour": null,
+    "age": 62.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p006381",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p006381.psv",
+    "has_sepsis": false,
+    "n_hours": 24,
+    "onset_hour": null,
+    "age": 73.7,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p109806",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p109806.psv",
+    "has_sepsis": false,
+    "n_hours": 20,
+    "onset_hour": null,
+    "age": 81.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p010695",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p010695.psv",
+    "has_sepsis": false,
+    "n_hours": 35,
+    "onset_hour": null,
+    "age": 77.6,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p014217",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p014217.psv",
+    "has_sepsis": false,
+    "n_hours": 31,
+    "onset_hour": null,
+    "age": 24.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p003858",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p003858.psv",
+    "has_sepsis": false,
+    "n_hours": 48,
+    "onset_hour": null,
+    "age": 72.6,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p112831",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p112831.psv",
+    "has_sepsis": false,
+    "n_hours": 53,
+    "onset_hour": null,
+    "age": 31.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p003006",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p003006.psv",
+    "has_sepsis": false,
+    "n_hours": 37,
+    "onset_hour": null,
+    "age": 69.3,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p011245",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p011245.psv",
+    "has_sepsis": false,
+    "n_hours": 59,
+    "onset_hour": null,
+    "age": 60.5,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p102619",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p102619.psv",
+    "has_sepsis": false,
+    "n_hours": 46,
+    "onset_hour": null,
+    "age": 64.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p119015",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p119015.psv",
+    "has_sepsis": false,
+    "n_hours": 46,
+    "onset_hour": null,
+    "age": 51.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p006683",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p006683.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 64.5,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p005460",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p005460.psv",
+    "has_sepsis": false,
+    "n_hours": 53,
+    "onset_hour": null,
+    "age": 55.4,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p105347",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p105347.psv",
+    "has_sepsis": false,
+    "n_hours": 42,
+    "onset_hour": null,
+    "age": 69.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p108324",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p108324.psv",
+    "has_sepsis": false,
+    "n_hours": 50,
+    "onset_hour": null,
+    "age": 55.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p112410",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p112410.psv",
+    "has_sepsis": false,
+    "n_hours": 50,
+    "onset_hour": null,
+    "age": 24.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p105035",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p105035.psv",
+    "has_sepsis": false,
+    "n_hours": 21,
+    "onset_hour": null,
+    "age": 62.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p000792",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p000792.psv",
+    "has_sepsis": false,
+    "n_hours": 53,
+    "onset_hour": null,
+    "age": 80.1,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p105580",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p105580.psv",
+    "has_sepsis": false,
+    "n_hours": 50,
+    "onset_hour": null,
+    "age": 68.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p102280",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p102280.psv",
+    "has_sepsis": false,
+    "n_hours": 53,
+    "onset_hour": null,
+    "age": 100.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p013329",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p013329.psv",
+    "has_sepsis": false,
+    "n_hours": 44,
+    "onset_hour": null,
+    "age": 54.7,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p113177",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p113177.psv",
+    "has_sepsis": false,
+    "n_hours": 40,
+    "onset_hour": null,
+    "age": 48.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p116529",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p116529.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 66.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p003124",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p003124.psv",
+    "has_sepsis": false,
+    "n_hours": 37,
+    "onset_hour": null,
+    "age": 45.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p006839",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p006839.psv",
+    "has_sepsis": false,
+    "n_hours": 55,
+    "onset_hour": null,
+    "age": 53.3,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p116761",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p116761.psv",
+    "has_sepsis": false,
+    "n_hours": 44,
+    "onset_hour": null,
+    "age": 66.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p105013",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p105013.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 69.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p110335",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p110335.psv",
+    "has_sepsis": false,
+    "n_hours": 23,
+    "onset_hour": null,
+    "age": 72.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p117556",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p117556.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 44.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p114564",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p114564.psv",
+    "has_sepsis": false,
+    "n_hours": 20,
+    "onset_hour": null,
+    "age": 78.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p114861",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p114861.psv",
+    "has_sepsis": false,
+    "n_hours": 46,
+    "onset_hour": null,
+    "age": 75.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p000780",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p000780.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 74.9,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p109845",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p109845.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 52.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p104604",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p104604.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 74.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p014683",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p014683.psv",
+    "has_sepsis": false,
+    "n_hours": 37,
+    "onset_hour": null,
+    "age": 71.4,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p002288",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p002288.psv",
+    "has_sepsis": false,
+    "n_hours": 25,
+    "onset_hour": null,
+    "age": 72.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p005482",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p005482.psv",
+    "has_sepsis": false,
+    "n_hours": 41,
+    "onset_hour": null,
+    "age": 78.1,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p100788",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p100788.psv",
+    "has_sepsis": false,
+    "n_hours": 20,
+    "onset_hour": null,
+    "age": 62.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p016577",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p016577.psv",
+    "has_sepsis": false,
+    "n_hours": 37,
+    "onset_hour": null,
+    "age": 45.9,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p109507",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p109507.psv",
+    "has_sepsis": false,
+    "n_hours": 47,
+    "onset_hour": null,
+    "age": 50.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p009984",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p009984.psv",
+    "has_sepsis": false,
+    "n_hours": 56,
+    "onset_hour": null,
+    "age": 70.6,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p000213",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p000213.psv",
+    "has_sepsis": false,
+    "n_hours": 55,
+    "onset_hour": null,
+    "age": 27.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p005258",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p005258.psv",
+    "has_sepsis": false,
+    "n_hours": 43,
+    "onset_hour": null,
+    "age": 59.4,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p107544",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p107544.psv",
+    "has_sepsis": false,
+    "n_hours": 52,
+    "onset_hour": null,
+    "age": 25.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p116809",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p116809.psv",
+    "has_sepsis": false,
+    "n_hours": 32,
+    "onset_hour": null,
+    "age": 76.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p011614",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p011614.psv",
+    "has_sepsis": false,
+    "n_hours": 16,
+    "onset_hour": null,
+    "age": 78.9,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p113301",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p113301.psv",
+    "has_sepsis": false,
+    "n_hours": 47,
+    "onset_hour": null,
+    "age": 88.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p104444",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p104444.psv",
+    "has_sepsis": false,
+    "n_hours": 40,
+    "onset_hour": null,
+    "age": 58.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p119564",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p119564.psv",
+    "has_sepsis": false,
+    "n_hours": 57,
+    "onset_hour": null,
+    "age": 43.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p109738",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p109738.psv",
+    "has_sepsis": false,
+    "n_hours": 46,
+    "onset_hour": null,
+    "age": 73.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p117400",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p117400.psv",
+    "has_sepsis": false,
+    "n_hours": 32,
+    "onset_hour": null,
+    "age": 50.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p001784",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p001784.psv",
+    "has_sepsis": false,
+    "n_hours": 22,
+    "onset_hour": null,
+    "age": 47.6,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p004715",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p004715.psv",
+    "has_sepsis": false,
+    "n_hours": 29,
+    "onset_hour": null,
+    "age": 85.4,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p010449",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p010449.psv",
+    "has_sepsis": false,
+    "n_hours": 24,
+    "onset_hour": null,
+    "age": 57.8,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p011099",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p011099.psv",
+    "has_sepsis": false,
+    "n_hours": 53,
+    "onset_hour": null,
+    "age": 82.4,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p112641",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p112641.psv",
+    "has_sepsis": false,
+    "n_hours": 40,
+    "onset_hour": null,
+    "age": 100.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p017095",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p017095.psv",
+    "has_sepsis": false,
+    "n_hours": 35,
+    "onset_hour": null,
+    "age": 58.8,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p011225",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p011225.psv",
+    "has_sepsis": false,
+    "n_hours": 47,
+    "onset_hour": null,
+    "age": 19.7,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p017082",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p017082.psv",
+    "has_sepsis": false,
+    "n_hours": 27,
+    "onset_hour": null,
+    "age": 62.5,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p003020",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p003020.psv",
+    "has_sepsis": false,
+    "n_hours": 40,
+    "onset_hour": null,
+    "age": 33.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p101521",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p101521.psv",
+    "has_sepsis": false,
+    "n_hours": 48,
+    "onset_hour": null,
+    "age": 49.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p104851",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p104851.psv",
+    "has_sepsis": false,
+    "n_hours": 42,
+    "onset_hour": null,
+    "age": 68.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p101430",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p101430.psv",
+    "has_sepsis": false,
+    "n_hours": 16,
+    "onset_hour": null,
+    "age": 62.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p106777",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p106777.psv",
+    "has_sepsis": false,
+    "n_hours": 44,
+    "onset_hour": null,
+    "age": 36.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p005433",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p005433.psv",
+    "has_sepsis": false,
+    "n_hours": 38,
+    "onset_hour": null,
+    "age": 39.9,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p009309",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p009309.psv",
+    "has_sepsis": false,
+    "n_hours": 47,
+    "onset_hour": null,
+    "age": 63.2,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p002352",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p002352.psv",
+    "has_sepsis": false,
+    "n_hours": 28,
+    "onset_hour": null,
+    "age": 50.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p106781",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p106781.psv",
+    "has_sepsis": false,
+    "n_hours": 38,
+    "onset_hour": null,
+    "age": 63.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p106074",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p106074.psv",
+    "has_sepsis": false,
+    "n_hours": 56,
+    "onset_hour": null,
+    "age": 70.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p006178",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p006178.psv",
+    "has_sepsis": false,
+    "n_hours": 26,
+    "onset_hour": null,
+    "age": 18.4,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p110918",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p110918.psv",
+    "has_sepsis": false,
+    "n_hours": 16,
+    "onset_hour": null,
+    "age": 64.0,
+    "gender": "M",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p014496",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p014496.psv",
+    "has_sepsis": false,
+    "n_hours": 21,
+    "onset_hour": null,
+    "age": 60.1,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p015377",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p015377.psv",
+    "has_sepsis": false,
+    "n_hours": 28,
+    "onset_hour": null,
+    "age": 50.5,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p116333",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p116333.psv",
+    "has_sepsis": false,
+    "n_hours": 50,
+    "onset_hour": null,
+    "age": 68.0,
+    "gender": "F",
+    "unit": "MICU"
+  },
+  {
+    "patient_id": "p112004",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p112004.psv",
+    "has_sepsis": false,
+    "n_hours": 11,
+    "onset_hour": null,
+    "age": 69.0,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p009732",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p009732.psv",
+    "has_sepsis": false,
+    "n_hours": 40,
+    "onset_hour": null,
+    "age": 73.5,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p008816",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p008816.psv",
+    "has_sepsis": false,
+    "n_hours": 55,
+    "onset_hour": null,
+    "age": 44.0,
+    "gender": "M",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p101589",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p101589.psv",
+    "has_sepsis": false,
+    "n_hours": 32,
+    "onset_hour": null,
+    "age": 78.0,
+    "gender": "F",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p012743",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setA\\p012743.psv",
+    "has_sepsis": false,
+    "n_hours": 39,
+    "onset_hour": null,
+    "age": 68.4,
+    "gender": "F",
+    "unit": "ICU"
+  },
+  {
+    "patient_id": "p119328",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p119328.psv",
+    "has_sepsis": false,
+    "n_hours": 18,
+    "onset_hour": null,
+    "age": 51.0,
+    "gender": "M",
+    "unit": "SICU"
+  },
+  {
+    "patient_id": "p111886",
+    "path": "C:\\Users\\Lenovo\\Pictures\\ML Projects\\sepsis_early_warning\\data\\training_setB\\p111886.psv",
+    "has_sepsis": false,
+    "n_hours": 19,
+    "onset_hour": null,
+    "age": 57.0,
+    "gender": "F",
+    "unit": "SICU"
+  }
+]
