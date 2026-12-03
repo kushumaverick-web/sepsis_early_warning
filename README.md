@@ -31,6 +31,13 @@ The system follows the official PhysioNet 2019 data schema and evaluates models 
 
 ---
 
+![ICU Ward Triage Board](docs/screenshots/1.png)
+
+![Live Bedside Monitor](docs/screenshots/2.png)
+
+![Model Benchmarks](docs/screenshots/3.png)
+
+
 ## Key Features
 
 | Feature | Implementation |
